@@ -4,7 +4,7 @@ Welcome to the RestApiBNB wiki!
 
 ![image](https://user-images.githubusercontent.com/78531307/111854370-39b3ac80-891f-11eb-9880-682a936f10bb.png)
 
-![image](https://user-images.githubusercontent.com/78531307/111854442-9adb8000-891fa-11eb-9246-22b36c7e0f38.png)
+![image](https://user-images.githubusercontent.com/78531307/111854781-69fc4a80-8921-11eb-811f-272709584fa8.png)
 
 ![image](https://user-images.githubusercontent.com/78531307/111854494-d24a2c80-891f-11eb-8bb3-bef02b2ed739.png)
 
